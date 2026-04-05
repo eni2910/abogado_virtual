@@ -1,0 +1,34 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+
+# Settings & env
+pydantic==2.10.1
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# LangChain + LangGraph
+langchain==0.3.7
+langchain-openai==0.2.9
+langchain-mongodb
+langchain-community==0.3.7
+langgraph==0.2.53
+
+# OpenAI
+openai==1.57.2
+
+# MongoDB
+pymongo
+motor==3.6.0
+
+# Twilio
+twilio==9.4.0
+
+# PDF processing
+pdfplumber==0.11.4
+pypdf==5.1.0
+
+# Utilities
+httpx==0.27.2
+tenacity==9.0.0
